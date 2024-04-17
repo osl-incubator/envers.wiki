@@ -1,5 +1,11 @@
 # Envers
 
+- **Documentation:** https://osl-incubator.github.io/envers
+- **License**: BSD 3 Clause: https://github.com/osl-incubator/makim/blob/main/LICENSE
+- **Code of Conduct**: https://github.com/osl-incubator/envers/blob/main/CODE_OF_CONDUCT.md
+
+---
+
 ## Project Idea 1: Improve the Initial Structure of Envers
 
 ### Abstract
@@ -46,14 +52,6 @@ quality. The specific tasks include:
      and robustness of the application. This includes adding tests for new
      features and refining existing tests for better reliability and efficiency.
 
-### License
-
-BSD 3 Clause: https://github.com/osl-incubator/makim/blob/main/LICENSE
-
-### Code of Conduct
-
-https://github.com/osl-incubator/envers/blob/main/CODE_OF_CONDUCT.md
-
 ### Current State
 
 Envers is a young project that aims to help teams to handle environment
@@ -82,7 +80,7 @@ variables in different kind of environments (production, staging, dev, etc)
     - YAML
     - Shell Script (basic)
 - Expected Time: 350 hours
-- Potential Mentor(s): Ivan Ogasawara, Ever Vino
+- Potential Mentor(s): Ivan Ogasawara
 
 ### References
 
